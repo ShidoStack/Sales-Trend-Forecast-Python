@@ -1,0 +1,13 @@
+Month,Product,Sales,Season
+Jan,Laptop,1200,Winter
+Feb,Laptop,1350,Winter
+Mar,Laptop,1600,Spring
+Apr,Laptop,1800,Spring
+May,Laptop,2000,Summer
+Jun,Laptop,2200,Summer
+Jul,Laptop,2500,Monsoon
+Aug,Laptop,2400,Monsoon
+Sep,Laptop,2100,Autumn
+Oct,Laptop,2300,Autumn
+Nov,Laptop,2600,Winter
+Dec,Laptop,3000,Winter

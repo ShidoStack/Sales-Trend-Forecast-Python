@@ -1,0 +1,19 @@
+{
+    "Next_Month_Prediction": 3150,
+    "Seasonal_Average": {
+        "Autumn": 2200.0,
+        "Monsoon": 2450.0,
+        "Spring": 1700.0,
+        "Summer": 2100.0,
+        "Winter": 2037.5
+    },
+    "Peak_Months": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+    ]
+}
